@@ -18,7 +18,7 @@
       ../../modules/gaming/gaming.nix
       ../../modules/services/searxng.nix
 
-      ../../modules/nixos/stylix.nix
+      #../../modules/nixos/stylix.nix
     ];
 
 
@@ -148,10 +148,10 @@
     vintagestory-server.enable = false; 
   };
 
-  my-stylix = {
-    enable = true;
-    theme = "gruvbox-dark-medium";
-  };
+  #my-stylix = {
+  #  enable = true;
+  #  theme = "gruvbox-dark-medium";
+  #};
   
 
 
@@ -220,7 +220,10 @@
 
     selfhost-docker = "sudo -u selfhost env XDG_RUNTIME_DIR=/run/user/996 DOCKER_HOST=unix:///run/user/996/docker.sock docker";
   };
-  xdg.portal.enable = true; # Enable desktop portal
+  xdg.portal = {
+    enable = true; # Enable desktop portal
+    config.common.default = "*"; # Address evaluation warning withiut changing behavior from hoe it was before xdg update that caused the warning
+  };
 
   programs.niri.enable = true;
   home-manager.backupFileExtension = "backup";

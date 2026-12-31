@@ -21,6 +21,7 @@
 
   # Enable terminal app
   programs.kitty.enable = true;
+  programs.vscode.enable = true;
 
   home.packages = with pkgs; [
     xwayland # NEEDED FOR WAYLAND COMPOSITORS 
@@ -31,6 +32,8 @@
 
     freetube # FOSS, privacy-focused YouTube client
     discord
+    firefox
+    vscode
   ];
 
 

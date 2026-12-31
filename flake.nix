@@ -106,6 +106,6 @@
       };
 
     # Set default config so the rebuild command doesn't require specifying ".#desktop# each time
-    nixosConfigurations.nixos = self.nixosConfigurations.desktop;
+    nixosConfigurations.nixos = self.nixosConfigurations.archnommer;
   };
 }
